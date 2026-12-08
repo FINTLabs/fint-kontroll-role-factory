@@ -11,7 +11,7 @@ workflows:
         - 'azure/k8s-deploy@v4.9'
         - 'azure/login@v1.6.1'
         - 'azure/use-kubelogin@v1.1'
-        - 'docker/build-push-action@v4.2.1'
+        - 'docker/build-push-action@v7.4.0'
         - 'docker/login-action@v2.1.0'
         - 'docker/metadata-action@v6.2.0'
     '.github/workflows/MD.yaml':
@@ -22,7 +22,7 @@ workflows:
         - 'azure/k8s-deploy@v4'
         - 'azure/login@v1.6.1'
         - 'azure/use-kubelogin@v1'
-        - 'docker/build-push-action@v5.4.0'
+        - 'docker/build-push-action@v7.4.0'
         - 'docker/login-action@v3.7.0'
         - 'docker/metadata-action@v6.2.0'
 dependencies:
@@ -81,14 +81,9 @@ dependencies:
         commit: 'sha1-f97d9b69d7763ec064b1620d3bcd08f3cc627e6c'
         owner_id: 6844498
         repo_id: 573563450
-    'docker/build-push-action@v4.2.1':
-        ref: 'v4.2.1'
-        commit: 'sha1-0a97817b6ade9f46837855d676c4cca3a2471fc9'
-        owner_id: 5429470
-        repo_id: 241092383
-    'docker/build-push-action@v5.4.0':
-        ref: 'v5.4.0'
-        commit: 'sha1-ca052bb54ab0790a636c9b5f226502c73d547a25'
+    'docker/build-push-action@v7.4.0':
+        ref: 'v7.4.0'
+        commit: 'sha1-c3c9e263c25d99ce0380d002d59b67737d91b0dc'
         owner_id: 5429470
         repo_id: 241092383
     'docker/login-action@v2.1.0':
