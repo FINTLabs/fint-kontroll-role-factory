@@ -4,36 +4,33 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/CD.yaml':
-        - 'actions/checkout@v3.3.0'
+        - 'actions/checkout@v7.0.1'
         - 'actions/github-script@v6.4.1'
-        - 'azure/aks-set-context@v3'
+        - 'azure/aks-set-context@v5'
+        - 'azure/k8s-artifact-substitute@v2.0.0'
         - 'azure/k8s-bake@v2.4'
-        - 'azure/k8s-deploy@v4.9'
+        - 'azure/k8s-deploy@v7.0.1'
         - 'azure/login@v1.6.1'
         - 'azure/use-kubelogin@v1.1'
-        - 'docker/build-push-action@v4.2.1'
+        - 'docker/build-push-action@v7.4.0'
         - 'docker/login-action@v2.1.0'
-        - 'docker/metadata-action@v4.3.0'
+        - 'docker/metadata-action@v6.2.0'
     '.github/workflows/MD.yaml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'actions/github-script@v6.4.1'
-        - 'azure/aks-set-context@v3'
+        - 'azure/aks-set-context@v5'
+        - 'azure/k8s-artifact-substitute@v2.0.0'
         - 'azure/k8s-bake@v2'
-        - 'azure/k8s-deploy@v4'
+        - 'azure/k8s-deploy@v7.0.1'
         - 'azure/login@v1.6.1'
         - 'azure/use-kubelogin@v1'
-        - 'docker/build-push-action@v5.4.0'
+        - 'docker/build-push-action@v7.4.0'
         - 'docker/login-action@v3.7.0'
-        - 'docker/metadata-action@v5.10.0'
+        - 'docker/metadata-action@v6.2.0'
 dependencies:
-    'actions/checkout@v3.3.0':
-        ref: 'v3.3.0'
-        commit: 'sha1-ac593985615ec2ede58e132d2e21d2b1cbd6127c'
-        owner_id: 44036562
-        repo_id: 197814629
-    'actions/checkout@v4.4.0':
-        ref: 'v4.4.0'
-        commit: 'sha1-11d5960a326750d5838078e36cf38b85af677262'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
     'actions/github-script@v6.4.1':
@@ -41,11 +38,16 @@ dependencies:
         commit: 'sha1-d7906e4ad0b1822421a7e6a35d5ca353c962f410'
         owner_id: 44036562
         repo_id: 205262760
-    'azure/aks-set-context@v3':
-        ref: 'v3'
-        commit: 'sha1-4edaee69f820359371ee8bc85189ac03a21d3a58'
+    'azure/aks-set-context@v5':
+        ref: 'v5'
+        commit: 'sha1-883bdc8d8d1d0fd87e66cc4ba6f0b618f9eb5281'
         owner_id: 6844498
         repo_id: 206243972
+    'azure/k8s-artifact-substitute@v2.0.0':
+        ref: 'v2.0.0'
+        commit: 'sha1-158198edaa1482733b1ee54372e577c9aff7c6a8'
+        owner_id: 6844498
+        repo_id: 506388868
     'azure/k8s-bake@v2':
         ref: 'v2'
         commit: 'sha1-24950e3f44c69c914261e3028a0fcd0fdcd93690'
@@ -56,14 +58,9 @@ dependencies:
         commit: 'sha1-24950e3f44c69c914261e3028a0fcd0fdcd93690'
         owner_id: 6844498
         repo_id: 216777951
-    'azure/k8s-deploy@v4':
-        ref: 'v4'
-        commit: 'sha1-1082a9290dd683dfe1d60582f418a27684e3a391'
-        owner_id: 6844498
-        repo_id: 206295157
-    'azure/k8s-deploy@v4.9':
-        ref: 'v4.9'
-        commit: 'sha1-5782616d03be4449f1b92222714416ddce2dc5c0'
+    'azure/k8s-deploy@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-bf1ec05e1d736ac4ac70bae889d3ec48c79e2213'
         owner_id: 6844498
         repo_id: 206295157
     'azure/login@v1.6.1':
@@ -81,14 +78,9 @@ dependencies:
         commit: 'sha1-f97d9b69d7763ec064b1620d3bcd08f3cc627e6c'
         owner_id: 6844498
         repo_id: 573563450
-    'docker/build-push-action@v4.2.1':
-        ref: 'v4.2.1'
-        commit: 'sha1-0a97817b6ade9f46837855d676c4cca3a2471fc9'
-        owner_id: 5429470
-        repo_id: 241092383
-    'docker/build-push-action@v5.4.0':
-        ref: 'v5.4.0'
-        commit: 'sha1-ca052bb54ab0790a636c9b5f226502c73d547a25'
+    'docker/build-push-action@v7.4.0':
+        ref: 'v7.4.0'
+        commit: 'sha1-c3c9e263c25d99ce0380d002d59b67737d91b0dc'
         owner_id: 5429470
         repo_id: 241092383
     'docker/login-action@v2.1.0':
@@ -101,13 +93,8 @@ dependencies:
         commit: 'sha1-c94ce9fb468520275223c153574b00df6fe4bcc9'
         owner_id: 5429470
         repo_id: 287743349
-    'docker/metadata-action@v4.3.0':
-        ref: 'v4.3.0'
-        commit: 'sha1-507c2f2dc502c992ad446e3d7a5dfbe311567a96'
-        owner_id: 5429470
-        repo_id: 306769011
-    'docker/metadata-action@v5.10.0':
-        ref: 'v5.10.0'
-        commit: 'sha1-c299e40c65443455700f0fdfc63efafe5b349051'
+    'docker/metadata-action@v6.2.0':
+        ref: 'v6.2.0'
+        commit: 'sha1-dc802804100637a589fabce1cb79ff13a1411302'
         owner_id: 5429470
         repo_id: 306769011
