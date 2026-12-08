@@ -8,7 +8,7 @@ workflows:
         - 'actions/github-script@v6.4.1'
         - 'azure/aks-set-context@v3'
         - 'azure/k8s-bake@v2.4'
-        - 'azure/k8s-deploy@v4.9'
+        - 'azure/k8s-deploy@v7'
         - 'azure/login@v1.6.1'
         - 'azure/use-kubelogin@v1.1'
         - 'docker/build-push-action@v4.2.1'
@@ -19,7 +19,7 @@ workflows:
         - 'actions/github-script@v6.4.1'
         - 'azure/aks-set-context@v3'
         - 'azure/k8s-bake@v2'
-        - 'azure/k8s-deploy@v4'
+        - 'azure/k8s-deploy@v7'
         - 'azure/login@v1.6.1'
         - 'azure/use-kubelogin@v1'
         - 'docker/build-push-action@v5.4.0'
@@ -56,14 +56,9 @@ dependencies:
         commit: 'sha1-24950e3f44c69c914261e3028a0fcd0fdcd93690'
         owner_id: 6844498
         repo_id: 216777951
-    'azure/k8s-deploy@v4':
-        ref: 'v4'
-        commit: 'sha1-1082a9290dd683dfe1d60582f418a27684e3a391'
-        owner_id: 6844498
-        repo_id: 206295157
-    'azure/k8s-deploy@v4.9':
-        ref: 'v4.9'
-        commit: 'sha1-5782616d03be4449f1b92222714416ddce2dc5c0'
+    'azure/k8s-deploy@v7':
+        ref: 'v7'
+        commit: 'sha1-bf1ec05e1d736ac4ac70bae889d3ec48c79e2213'
         owner_id: 6844498
         repo_id: 206295157
     'azure/login@v1.6.1':
