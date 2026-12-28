@@ -5,27 +5,27 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/CD.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/github-script@v6.4.1'
+        - 'actions/github-script@v9.0.0'
         - 'azure/aks-set-context@v5'
         - 'azure/k8s-artifact-substitute@v2.0.0'
-        - 'azure/k8s-bake@v2.4'
+        - 'azure/k8s-bake@v4'
         - 'azure/k8s-deploy@v7.0.1'
-        - 'azure/login@v1.6.1'
-        - 'azure/use-kubelogin@v1.1'
+        - 'azure/login@v3.1.0'
+        - 'azure/use-kubelogin@v1.3'
         - 'docker/build-push-action@v7.4.0'
-        - 'docker/login-action@v2.1.0'
+        - 'docker/login-action@v4.8.0'
         - 'docker/metadata-action@v6.2.0'
     '.github/workflows/MD.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/github-script@v6.4.1'
+        - 'actions/github-script@v9.0.0'
         - 'azure/aks-set-context@v5'
         - 'azure/k8s-artifact-substitute@v2.0.0'
-        - 'azure/k8s-bake@v2'
+        - 'azure/k8s-bake@v4'
         - 'azure/k8s-deploy@v7.0.1'
-        - 'azure/login@v1.6.1'
+        - 'azure/login@v3.1.0'
         - 'azure/use-kubelogin@v1'
         - 'docker/build-push-action@v7.4.0'
-        - 'docker/login-action@v3.7.0'
+        - 'docker/login-action@v4.8.0'
         - 'docker/metadata-action@v6.2.0'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -33,9 +33,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/github-script@v6.4.1':
-        ref: 'v6.4.1'
-        commit: 'sha1-d7906e4ad0b1822421a7e6a35d5ca353c962f410'
+    'actions/github-script@v9.0.0':
+        ref: 'v9.0.0'
+        commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
         owner_id: 44036562
         repo_id: 205262760
     'azure/aks-set-context@v5':
@@ -48,14 +48,9 @@ dependencies:
         commit: 'sha1-158198edaa1482733b1ee54372e577c9aff7c6a8'
         owner_id: 6844498
         repo_id: 506388868
-    'azure/k8s-bake@v2':
-        ref: 'v2'
-        commit: 'sha1-24950e3f44c69c914261e3028a0fcd0fdcd93690'
-        owner_id: 6844498
-        repo_id: 216777951
-    'azure/k8s-bake@v2.4':
-        ref: 'v2.4'
-        commit: 'sha1-24950e3f44c69c914261e3028a0fcd0fdcd93690'
+    'azure/k8s-bake@v4':
+        ref: 'v4'
+        commit: 'sha1-bf8bfd33b007edea820fe80983239bca24012239'
         owner_id: 6844498
         repo_id: 216777951
     'azure/k8s-deploy@v7.0.1':
@@ -63,9 +58,9 @@ dependencies:
         commit: 'sha1-bf1ec05e1d736ac4ac70bae889d3ec48c79e2213'
         owner_id: 6844498
         repo_id: 206295157
-    'azure/login@v1.6.1':
-        ref: 'v1.6.1'
-        commit: 'sha1-cb79c773a3cfa27f31f25eb3f677781210c9ce3d'
+    'azure/login@v3.1.0':
+        ref: 'v3.1.0'
+        commit: 'sha1-a641126d1b8aa4d1fa005f4f92df94a3a4c4c906'
         owner_id: 6844498
         repo_id: 210798615
     'azure/use-kubelogin@v1':
@@ -73,9 +68,9 @@ dependencies:
         commit: 'sha1-76597ae0fcbaace21b05e13a2cbf8daee2c6e820'
         owner_id: 6844498
         repo_id: 573563450
-    'azure/use-kubelogin@v1.1':
-        ref: 'v1.1'
-        commit: 'sha1-f97d9b69d7763ec064b1620d3bcd08f3cc627e6c'
+    'azure/use-kubelogin@v1.3':
+        ref: 'v1.3'
+        commit: 'sha1-0ce7c36141aa27d4934872cf00b0120804c98a29'
         owner_id: 6844498
         repo_id: 573563450
     'docker/build-push-action@v7.4.0':
@@ -83,14 +78,9 @@ dependencies:
         commit: 'sha1-c3c9e263c25d99ce0380d002d59b67737d91b0dc'
         owner_id: 5429470
         repo_id: 241092383
-    'docker/login-action@v2.1.0':
-        ref: 'v2.1.0'
-        commit: 'sha1-f4ef78c080cd8ba55a85445d5b36e214a81df20a'
-        owner_id: 5429470
-        repo_id: 287743349
-    'docker/login-action@v3.7.0':
-        ref: 'v3.7.0'
-        commit: 'sha1-c94ce9fb468520275223c153574b00df6fe4bcc9'
+    'docker/login-action@v4.8.0':
+        ref: 'v4.8.0'
+        commit: 'sha1-8aa5831fb8d48d8f76594c7ddde61ae58019f550'
         owner_id: 5429470
         repo_id: 287743349
     'docker/metadata-action@v6.2.0':
